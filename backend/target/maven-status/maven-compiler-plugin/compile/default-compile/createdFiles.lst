@@ -1,0 +1,4 @@
+com\example\gym\model\Person.class
+com\example\gym\GymBackendApplication.class
+com\example\gym\controller\PersonController.class
+com\example\gym\controller\PersonController$1.class
